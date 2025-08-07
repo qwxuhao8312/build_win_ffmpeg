@@ -1,0 +1,14 @@
+prefix=/build/output/x64
+exec_prefix=${prefix}
+libdir=/build/output/x64/lib
+includedir=/build/output/x64/include
+
+Name: libavfilter
+Description: FFmpeg audio/video filtering library
+Version: 7.110.100
+Requires: 
+Requires.private: libavutil >= 56.70.100
+Conflicts:
+Libs: -L${libdir}  -lavfilter 
+Libs.private: -lm -latomic
+Cflags: -I${includedir}
